@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Bem-vindo, <span id="userName"></span>!</h2>
+    <button id="logoutBtn">Logout</button>
+    <p id="timer">Sessão expira em: 60s</p>
+
+    <h3>Status HTTP</h3>
+    <div class="buttons">
+      <button onclick="checkStatus(200)">Status 200</button>
+      <button onclick="checkStatus(201)">Status 201</button>
+      <button onclick="checkStatus(400)">Status 400</button>
+      <button onclick="checkStatus(404)">Status 404</button>
+      <button onclick="checkStatus(500)">Status 500</button>
+    </div>
+
+    <div id="resultado"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
